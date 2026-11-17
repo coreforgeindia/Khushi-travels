@@ -165,6 +165,26 @@ export default function ServiceDetailPage({ params }: ServicePageProps) {
         </div>
       </section>
 
+      {/* Related Services & Travel Solutions */}
+      <section className="bg-gray-50 py-12 border-t border-gray-100">
+        <div className="container-custom max-w-4xl text-center">
+          <h2 className="font-heading font-bold text-xl text-brand-navy mb-6">
+            Explore All Services & Travel Solutions
+          </h2>
+          <div className="flex flex-wrap justify-center gap-3">
+            {SERVICES_DATA.filter((s) => s.slug !== service.slug).map((s) => (
+              <a
+                key={s.slug}
+                href={`/services/${s.slug}/`}
+                className="px-4 py-2 rounded-full bg-white border border-slate-200 text-xs font-semibold text-brand-navy hover:border-amber-400 hover:text-amber-600 transition"
+              >
+                {s.title}
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <FAQAccordion items={FAQS_DATA} />
 
       <ServiceCoverage />

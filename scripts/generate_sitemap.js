@@ -167,14 +167,18 @@ ${u.images.map((image) => `    <image:image><image:loc>${image}</image:loc></ima
 const robotsTxt = `User-agent: *
 Allow: /
 
-# Production XML Sitemap
+# Production XML Sitemaps
 Sitemap: ${SITE_URL}/sitemap.xml
+Sitemap: ${SITE_URL}/image-sitemap.xml
 `;
 
 fs.writeFileSync('public/sitemap.xml', sitemapXml, 'utf8');
 fs.writeFileSync('sitemap.xml', sitemapXml, 'utf8');
 fs.writeFileSync('public/robots.txt', robotsTxt, 'utf8');
 fs.writeFileSync('robots.txt', robotsTxt, 'utf8');
+if (fs.existsSync('public/image-sitemap.xml')) {
+  fs.copyFileSync('public/image-sitemap.xml', 'image-sitemap.xml');
+}
 
 console.log('✓ Successfully wrote public/sitemap.xml and sitemap.xml');
 console.log('✓ Successfully wrote public/robots.txt and robots.txt');

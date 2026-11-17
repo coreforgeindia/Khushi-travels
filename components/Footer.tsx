@@ -38,9 +38,13 @@ export default function Footer() {
   ];
 
   const supportLinks = [
+    { name: "About Khushi Travels", href: "/services/best-tempo-traveller-rental-bangalore/" },
+    { name: "Corporate Fleet Rental", href: "/services/corporate-tempo-traveller-rental-bangalore/" },
+    { name: "Airport Transfers (BLR)", href: "/services/airport-transfer-tempo-traveller-bangalore/" },
+    { name: "Wedding Guest Transport", href: "/services/wedding-guest-transport-tempo-traveller-bangalore/" },
+    { name: "Travel Guides & Blog", href: "/services/luxury-tempo-traveller-blog/" },
     { name: "Terms & Conditions", href: "/terms/" },
     { name: "Privacy Policy", href: "/privacy/" },
-    { name: "Booking Information", href: "/services/corporate-tempo-traveller-rental-bangalore/" },
     { name: "Frequently Asked Questions", href: "/#faq" },
     { name: "Get a Travel Quote", href: "/hire-tempo-traveller-bangalore/" },
   ];

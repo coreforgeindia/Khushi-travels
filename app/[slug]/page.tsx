@@ -166,8 +166,15 @@ export function generateMetadata({ params }: LandingPageProps): Metadata {
     description,
     alternates: { canonical },
     robots: {
-      index: false,
+      index: true,
       follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-video-preview": -1,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+      },
     },
     openGraph: {
       type: "website",

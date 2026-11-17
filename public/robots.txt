@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
-# Production XML Sitemap
+# Production XML Sitemaps
 Sitemap: https://khushitravel.in/sitemap.xml
+Sitemap: https://khushitravel.in/image-sitemap.xml
