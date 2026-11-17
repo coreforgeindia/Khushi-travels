@@ -94,7 +94,23 @@
 /localities/tempo-traveller-in-electronic-city-bangalore.html /localities/tempo-traveller-in-electronic-city-bangalore/ 301
 /localities/tempo-traveller-in-yelahanka-bangalore.html /localities/tempo-traveller-in-yelahanka-bangalore/ 301
 /localities/tempo-traveller-in-yeshwanthpur-bangalore.html /localities/tempo-traveller-in-yeshwanthpur-bangalore/ 301
+/service-coverage/tempo-traveller-in-marathahalli-bangalore.html /localities/tempo-traveller-in-marathahalli-bangalore/ 301
+/service-coverage/tempo-traveller-in-whitefield-bangalore.html /localities/tempo-traveller-in-whitefield-bangalore/ 301
+/service-coverage/tempo-traveller-in-koramangala-bangalore.html /localities/tempo-traveller-in-koramangala-bangalore/ 301
+/service-coverage/tempo-traveller-in-hsr-layout-bangalore.html /localities/tempo-traveller-in-hsr-layout-bangalore/ 301
+/service-coverage/tempo-traveller-in-btm-layout-bangalore.html /localities/tempo-traveller-in-btm-layout-bangalore/ 301
+/service-coverage/tempo-traveller-in-electronic-city-bangalore.html /localities/tempo-traveller-in-electronic-city-bangalore/ 301
+/service-coverage/tempo-traveller-in-jp-nagar-bangalore.html /localities/tempo-traveller-in-jp-nagar-bangalore/ 301
+/service-coverage/tempo-traveller-in-jayanagar-bangalore.html /localities/tempo-traveller-in-jayanagar-bangalore/ 301
+/service-coverage/tempo-traveller-in-banashankari-bangalore.html /localities/tempo-traveller-in-banashankari-bangalore/ 301
+/service-coverage/tempo-traveller-in-indiranagar-bangalore.html /localities/tempo-traveller-in-indiranagar-bangalore/ 301
+/service-coverage/tempo-traveller-in-mg-road-bangalore.html /localities/tempo-traveller-in-mg-road-bangalore/ 301
+/service-coverage/tempo-traveller-in-hebbal-bangalore.html /localities/tempo-traveller-in-hebbal-bangalore/ 301
+/service-coverage/tempo-traveller-in-yelahanka-bangalore.html /localities/tempo-traveller-in-yelahanka-bangalore/ 301
+/service-coverage/tempo-traveller-in-rajajinagar-bangalore.html /localities/tempo-traveller-in-rajajinagar-bangalore/ 301
 /service-coverage/tempo-traveller-in-yeshwanthpur-bangalore.html /localities/tempo-traveller-in-yeshwanthpur-bangalore/ 301
+/service-coverage/* /localities/:splat 301
+/service-coverage /hire-tempo-traveller-bangalore/ 301
 /tempo-traveller-in-marathahalli-bangalore.html /localities/tempo-traveller-in-marathahalli-bangalore/ 301
 /tempo-traveller-in-bellandur-comfortable-relable/ /localities/tempo-traveller-in-marathahalli-bangalore/ 301
 /tempo-traveller-in-bellandur-comfortable-relable /localities/tempo-traveller-in-marathahalli-bangalore/ 301
@@ -118,12 +134,25 @@
 /fleet/routes/bangalore-to-hyderabad-tempo-traveller.html /routes/bangalore-to-hyderabad-tempo-traveller/ 301
 /fleet/routes/bangalore-to-mangalore-tempo-traveller.html /routes/bangalore-to-mangalore-tempo-traveller/ 301
 /fleet/routes/bangalore-to-shirdi-tempo-traveller.html /routes/bangalore-to-shirdi-tempo-traveller/ 301
+/fleet/routes/* /routes/:splat 301
 
 # Old /services/routes/*.html -> /routes/*/
-/services/routes/bangalore-to-chennai-tempo-traveller.html /routes/bangalore-to-chennai-tempo-traveller/ 301
+/services/routes/bangalore-to-mysore-tempo-traveller.html /routes/bangalore-to-mysore-tempo-traveller/ 301
+/services/routes/bangalore-to-coorg-tempo-traveller.html /routes/bangalore-to-coorg-tempo-traveller/ 301
+/services/routes/bangalore-to-ooty-tempo-traveller.html /routes/bangalore-to-ooty-tempo-traveller/ 301
+/services/routes/bangalore-to-wayanad-tempo-traveller.html /routes/bangalore-to-wayanad-tempo-traveller/ 301
 /services/routes/bangalore-to-tirupati-tempo-traveller.html /routes/bangalore-to-tirupati-tempo-traveller/ 301
+/services/routes/bangalore-to-chikmagalur-tempo-traveller.html /routes/bangalore-to-chikmagalur-tempo-traveller/ 301
+/services/routes/bangalore-to-pondicherry-tempo-traveller.html /routes/bangalore-to-pondicherry-tempo-traveller/ 301
+/services/routes/bangalore-to-goa-tempo-traveller.html /routes/bangalore-to-goa-tempo-traveller/ 301
+/services/routes/bangalore-to-hampi-tempo-traveller.html /routes/bangalore-to-hampi-tempo-traveller/ 301
+/services/routes/bangalore-to-kodaikanal-tempo-traveller.html /routes/bangalore-to-kodaikanal-tempo-traveller/ 301
+/services/routes/bangalore-to-chennai-tempo-traveller.html /routes/bangalore-to-chennai-tempo-traveller/ 301
 /services/routes/bangalore-to-hyderabad-tempo-traveller.html /routes/bangalore-to-hyderabad-tempo-traveller/ 301
+/services/routes/bangalore-to-mangalore-tempo-traveller.html /routes/bangalore-to-mangalore-tempo-traveller/ 301
 /services/routes/bangalore-to-shirdi-tempo-traveller.html /routes/bangalore-to-shirdi-tempo-traveller/ 301
+/services/routes/* /routes/:splat 301
+/services/routes /tour-packages-from-bangalore/ 301
 
 # Old /routes/*.html (including Pondicherry typo variant) -> /routes/*/
 /routes/bangalore-to-pondicherry-tempo-troveller.html /routes/bangalore-to-pondicherry-tempo-traveller/ 301

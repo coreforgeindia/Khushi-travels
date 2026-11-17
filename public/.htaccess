@@ -103,10 +103,22 @@ RewriteRule ^fleet/routes/bangalore-to-mangalore-tempo-traveller\.html$ /routes/
 RewriteRule ^fleet/routes/bangalore-to-shirdi-tempo-traveller\.html$ /routes/bangalore-to-shirdi-tempo-traveller/ [R=301,L]
 
 # Old /services/routes/*.html -> /routes/*/
-RewriteRule ^services/routes/bangalore-to-chennai-tempo-traveller\.html$ /routes/bangalore-to-chennai-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-mysore-tempo-traveller\.html$ /routes/bangalore-to-mysore-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-coorg-tempo-traveller\.html$ /routes/bangalore-to-coorg-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-ooty-tempo-traveller\.html$ /routes/bangalore-to-ooty-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-wayanad-tempo-traveller\.html$ /routes/bangalore-to-wayanad-tempo-traveller/ [R=301,L]
 RewriteRule ^services/routes/bangalore-to-tirupati-tempo-traveller\.html$ /routes/bangalore-to-tirupati-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-chikmagalur-tempo-traveller\.html$ /routes/bangalore-to-chikmagalur-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-pondicherry-tempo-traveller\.html$ /routes/bangalore-to-pondicherry-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-goa-tempo-traveller\.html$ /routes/bangalore-to-goa-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-hampi-tempo-traveller\.html$ /routes/bangalore-to-hampi-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-kodaikanal-tempo-traveller\.html$ /routes/bangalore-to-kodaikanal-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-chennai-tempo-traveller\.html$ /routes/bangalore-to-chennai-tempo-traveller/ [R=301,L]
 RewriteRule ^services/routes/bangalore-to-hyderabad-tempo-traveller\.html$ /routes/bangalore-to-hyderabad-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/bangalore-to-mangalore-tempo-traveller\.html$ /routes/bangalore-to-mangalore-tempo-traveller/ [R=301,L]
 RewriteRule ^services/routes/bangalore-to-shirdi-tempo-traveller\.html$ /routes/bangalore-to-shirdi-tempo-traveller/ [R=301,L]
+RewriteRule ^services/routes/(.*)$ /routes/$1 [R=301,L]
+RewriteRule ^service-coverage/(.*)$ /localities/$1 [R=301,L]
 
 # Old /routes/*.html (including Pondicherry typo variant) -> /routes/*/
 RewriteRule ^routes/bangalore-to-pondicherry-tempo-troveller\.html$ /routes/bangalore-to-pondicherry-tempo-traveller/ [R=301,L]
