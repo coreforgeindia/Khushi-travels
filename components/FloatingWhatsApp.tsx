@@ -11,7 +11,7 @@ export default function FloatingWhatsApp() {
     <div className="fixed bottom-[calc(1rem+env(safe-area-inset-bottom,0px))] right-3.5 sm:bottom-6 sm:right-6 md:bottom-7 md:right-7 z-40 flex flex-col items-center gap-2.5 sm:gap-3 pointer-events-auto">
       {/* Floating Instagram Button - Visually secondary on mobile */}
       <a
-        href="https://www.instagram.com/khushi_travels_"
+        href="https://www.instagram.com/khushitoursandtravelsofficial?fqnt=bnIzd2h5dmlyNDJu"
         target="_blank"
         rel="noopener noreferrer"
         className="flex w-9 h-9 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-full bg-gradient-to-tr from-[#f09433] via-[#dc2743] to-[#bc1888] text-white items-center justify-center shadow-md hover:shadow-xl hover:scale-105 active:scale-95 transition-all duration-200 focus:outline-none focus-visible:ring-4 focus-visible:ring-pink-300 opacity-90 hover:opacity-100 group"

@@ -107,10 +107,12 @@ export const FLEET_DATA: Vehicle[] = [
     category: "urbania",
     image: "/images/fleet/force-urbania-luxury-van-bangalore-1.webp",
     gallery: [
+      "/images/fleet/force-urbania-white-luxury-van-bangalore.webp",
+      "/images/fleet/force-urbania-luxury-seats-interior-bangalore.webp",
       "/images/fleet/force-urbania-luxury-van-bangalore-2.webp",
       "/images/fleet/force-urbania-luxury-van-bangalore-3.webp",
-      "/images/fleet/force-urbania-luxury-van-bangalore-4.webp",
       "/images/fleet/force-urbania-luxury-van-bangalore-5.webp",
+      "/images/fleet/force-urbania-luxury-van-bangalore-1.webp",
     ],
     features: [
       "European monocoque body with car-like ride quality",
@@ -134,10 +136,8 @@ export const FLEET_DATA: Vehicle[] = [
     category: "bus",
     image: "/images/fleet/luxury-50-seater-bus-bangalore-1.webp",
     gallery: [
-      "/images/fleet/luxury-50-seater-bus-bangalore-2.webp",
       "/images/fleet/luxury-50-seater-bus-bangalore-3.webp",
       "/images/fleet/luxury-50-seater-bus-bangalore-4.webp",
-      "/images/fleet/luxury-50-seater-bus-bangalore-5.webp",
     ],
     features: [
       "Pushback seats with broad calf-support and recline",
@@ -162,7 +162,6 @@ export const FLEET_DATA: Vehicle[] = [
     image: "/images/fleet/luxury-minibus-rental-bangalore-1.webp",
     gallery: [
       "/images/fleet/luxury-minibus-rental-bangalore-1.webp",
-      "/images/fleet/luxury-minibus-rental-bangalore-2.webp",
     ],
     features: [
       "2x2 plush pushback passenger seating",
@@ -212,6 +211,7 @@ export const FLEET_DATA: Vehicle[] = [
     category: "car",
     image: "/images/fleet/luxury-car-bangalore-1.webp",
     gallery: [
+      "/images/fleet/maruti-suzuki-dzire-sedan-bangalore.webp",
       "/images/fleet/toyota-innova-crysta-bangalore-1.webp",
       "/images/fleet/toyota-innova-crysta-bangalore-2.webp",
     ],

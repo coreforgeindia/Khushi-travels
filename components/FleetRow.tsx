@@ -179,8 +179,8 @@ export default function FleetRows() {
             <div className="contents sm:block space-y-0 sm:space-y-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/force-urbania-16-seater-bangalore-3.webp")}
-                alt="Force Urbania luxury seats with ample legroom"
+                src={getAssetPath("/images/fleet/force-urbania-luxury-seats-interior-bangalore.webp")}
+                alt="Force Urbania luxury pushback seats with aisle runner"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-48 object-cover"
                 loading="lazy"
                 width={600}
@@ -188,8 +188,8 @@ export default function FleetRows() {
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/force-urbania-10-seater-bangalore-1.webp")}
-                alt="Spacious aisle and standing height interior of Force Urbania"
+                src={getAssetPath("/images/fleet/force-urbania-white-luxury-van-bangalore.webp")}
+                alt="White Force Urbania luxury van rental Bangalore"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-64 object-cover"
                 loading="lazy"
                 width={600}
@@ -363,8 +363,8 @@ export default function FleetRows() {
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/luxury-40-seater-bus-bangalore-1.webp")}
-                alt="40 seater luxury bus exterior"
+                src={getAssetPath("/images/fleet/luxury-50-seater-bus-bangalore-4.webp")}
+                alt="Luxury bus passenger seating with comfortable pushback seats"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-48 object-cover"
                 loading="lazy"
                 width={600}
@@ -383,8 +383,8 @@ export default function FleetRows() {
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/luxury-minibus-rental-bangalore-2.webp")}
-                alt="Premium minibus interior with air suspension"
+                src={getAssetPath("/images/fleet/luxury-50-seater-bus-bangalore-3.webp")}
+                alt="Luxury coach interior with pushback seats and ambient lighting"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-64 object-cover"
                 loading="lazy"
                 width={600}
@@ -420,8 +420,8 @@ export default function FleetRows() {
             <div className="contents sm:block space-y-0 sm:space-y-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/toyota-innova-crysta-bangalore-2.webp")}
-                alt="Toyota Crysta luxury SUV for family outings Bangalore"
+                src={getAssetPath("/images/fleet/luxury-car-bangalore-1.webp")}
+                alt="Executive sedan car rental Bangalore - Maruti Dzire"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-48 object-cover"
                 loading="lazy"
                 width={600}
@@ -429,8 +429,8 @@ export default function FleetRows() {
               />
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={getAssetPath("/images/fleet/toyota-innova-crysta-bangalore-1.webp")}
-                alt="Premium car for airport transfers Bangalore"
+                src={getAssetPath("/images/fleet/maruti-suzuki-dzire-sedan-bangalore.webp")}
+                alt="Maruti Suzuki Dzire Tour S sedan cab rental Bangalore"
                 className="rounded-[16px] sm:rounded-2xl shadow-sm sm:shadow-lg w-full aspect-[4/3] sm:aspect-auto h-auto sm:h-64 object-cover"
                 loading="lazy"
                 width={600}
