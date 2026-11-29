@@ -1,9 +1,11 @@
 import React from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import FAQAccordion from "@/components/FAQAccordion";
 import ServiceCoverage from "@/components/ServiceCoverage";
+import { BLOG_POSTS } from "@/data/blogs";
 import { SERVICES_DATA } from "@/data/services";
 import { FAQS_DATA } from "@/data/faqs";
 import { getAssetPath } from "@/lib/assets";
@@ -162,6 +164,46 @@ export default function ServiceDetailPage({ params }: ServicePageProps) {
               </div>
             ))}
           </div>
+
+          {service.slug === "luxury-tempo-traveller-blog" && (
+            <div className="mt-14 pt-10 border-t border-gray-100 text-left">
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
+                <div>
+                  <span className="text-xs font-bold uppercase tracking-wider text-amber-600">
+                    Latest Travel &amp; Pilgrimage Articles
+                  </span>
+                  <h2 className="font-heading text-2xl font-bold text-brand-navy mt-1">
+                    Featured Route &amp; Pilgrimage Guides
+                  </h2>
+                </div>
+                <Link
+                  href="/blog/"
+                  className="text-sm font-bold text-amber-600 hover:text-amber-700"
+                >
+                  View All Blog Guides →
+                </Link>
+              </div>
+              <div className="grid md:grid-cols-2 gap-6">
+                {BLOG_POSTS.map((post) => (
+                  <Link
+                    key={post.slug}
+                    href={`/blog/${post.slug}/`}
+                    className="p-5 rounded-2xl bg-amber-50/50 border border-amber-200/70 hover:shadow-md transition-all block"
+                  >
+                    <div className="text-xs font-bold text-amber-700 uppercase mb-1">
+                      {post.category} • {post.lastUpdated}
+                    </div>
+                    <h3 className="font-heading font-bold text-brand-navy text-base mb-2">
+                      {post.title}
+                    </h3>
+                    <p className="text-xs text-gray-600 leading-relaxed line-clamp-3">
+                      {post.directAnswer}
+                    </p>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

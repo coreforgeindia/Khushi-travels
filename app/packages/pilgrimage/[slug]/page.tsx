@@ -137,6 +137,7 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
 
   const is12Jyotirlinga = pkg.slug === "12-jyotirlinga-yatra";
   const isSouthIndiaCircuit = pkg.slug === "south-india-temple-circuit";
+  const isTrirangaDarshana = pkg.slug === "triranga-darshana";
   const relatedPackages = getPackagesByCategory("special")
     .filter((p) => p.slug !== pkg.slug)
     .slice(0, 3);
@@ -261,6 +262,83 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
 
         {/* Content Body */}
         <div className="container-custom max-w-5xl mx-auto py-12 px-4">
+          {/* If Triranga Darshana, showcase flyer poster, 3 Ranga Shrines & Fixed Departure Dates */}
+          {isTrirangaDarshana && (
+            <div className="mb-14 bg-white rounded-3xl border border-amber-200/80 shadow-sm overflow-hidden">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 p-6 sm:p-8 items-center">
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-50">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={getAssetPath(pkg.image)}
+                      alt="Triranga Darshana One Day Trip by AC Volvo Bus - Khushi Tours & Travels"
+                      className="w-full h-auto object-contain"
+                      loading="eager"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+                <div className="lg:col-span-7 space-y-5">
+                  <div>
+                    <span className="text-amber-600 font-bold text-xs uppercase tracking-wider">
+                      Sacred Kaveri Island Shrines • Fixed Departure
+                    </span>
+                    <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#1a365d] mt-1">
+                      Adhi Ranga, Madhya Ranga &amp; Anthya Ranga in One Day
+                    </h2>
+                    <p className="text-sm text-gray-600 mt-2 leading-relaxed">
+                      Join Khushi Tours &amp; Travels for an all-inclusive one-day Triranga Darshana pilgrimage from Bangalore by AC Volvo Bus with pure vegetarian food included at ₹3,800/- per person.
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div className="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/70">
+                      <div className="text-[11px] font-bold text-amber-700 uppercase">1. Adhi Ranga</div>
+                      <div className="font-heading font-bold text-sm text-[#1a365d] mt-0.5">Srirangapatna</div>
+                      <div className="text-xs text-gray-600 mt-0.5">Sri Ranganathaswamy Temple, Karnataka</div>
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/70">
+                      <div className="text-[11px] font-bold text-amber-700 uppercase">2. Madhya Ranga</div>
+                      <div className="font-heading font-bold text-sm text-[#1a365d] mt-0.5">Shivanasamudra</div>
+                      <div className="text-xs text-gray-600 mt-0.5">Sri Ranganathaswamy Temple, Karnataka</div>
+                    </div>
+                    <div className="p-3.5 rounded-xl bg-amber-50/70 border border-amber-200/70">
+                      <div className="text-[11px] font-bold text-amber-700 uppercase">3. Anthya Ranga</div>
+                      <div className="font-heading font-bold text-sm text-[#1a365d] mt-0.5">Srirangam</div>
+                      <div className="text-xs text-gray-600 mt-0.5">Sri Ranganathaswamy Temple, Tamil Nadu</div>
+                    </div>
+                  </div>
+
+                  <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+                    <div className="text-xs font-bold text-[#1a365d] uppercase tracking-wider">
+                      Upcoming Travel Dates (₹3,800/- Per Person)
+                    </div>
+                    <div className="flex flex-wrap gap-2 text-xs">
+                      <span className="px-3 py-1 rounded-full bg-white border border-slate-200 font-semibold text-[#1a365d]">
+                        December: 16, 20, 25, 27
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-white border border-slate-200 font-semibold text-[#1a365d]">
+                        January: 1, 3, 10
+                      </span>
+                      <span className="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 font-semibold text-emerald-800">
+                        AC Volvo Bus • Food Included
+                      </span>
+                    </div>
+                    <div className="pt-1 flex flex-wrap items-center gap-4 text-xs text-gray-600">
+                      <span>Booking Helpline: <strong className="text-[#1a365d]">9901333113</strong> | <strong className="text-[#1a365d]">9632721942</strong></span>
+                      <Link
+                        href="/blog/triranga-darshana-one-day-trip-from-bangalore/"
+                        className="text-amber-700 font-bold hover:underline"
+                      >
+                        Read Complete Triranga Darshana Guide →
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          )}
+
           {/* If 12 Jyotirlinga, showcase all 12 Shrines in a visual grid */}
           {is12Jyotirlinga && (
             <div className="mb-14">
@@ -462,15 +540,21 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-gray-500">Meals:</span>
-                    <span className="font-bold text-emerald-700">Satvik Pure Vegetarian</span>
+                    <span className="font-bold text-emerald-700">
+                      {isTrirangaDarshana ? "Food Included (Pure Veg)" : "Satvik Pure Vegetarian"}
+                    </span>
                   </div>
                   <div className="flex items-center justify-between">
-                    <span className="text-gray-500">Stay:</span>
-                    <span className="font-bold text-[#1a365d]">Clean 3-Star AC Rooms</span>
+                    <span className="text-gray-500">{isTrirangaDarshana ? "Coach:" : "Stay:"}</span>
+                    <span className="font-bold text-[#1a365d]">
+                      {isTrirangaDarshana ? "AC Volvo Bus" : "Clean 3-Star AC Rooms"}
+                    </span>
                   </div>
                   <div className="flex items-center justify-between">
-                    <span className="text-gray-500">Senior Care:</span>
-                    <span className="font-bold text-[#1a365d]">Paced Rest Intervals</span>
+                    <span className="text-gray-500">{isTrirangaDarshana ? "Return:" : "Senior Care:"}</span>
+                    <span className="font-bold text-[#1a365d]">
+                      {isTrirangaDarshana ? "Same-Day Return" : "Paced Rest Intervals"}
+                    </span>
                   </div>
                 </div>
 

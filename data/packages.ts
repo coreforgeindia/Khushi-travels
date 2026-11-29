@@ -2535,6 +2535,56 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
     priceStatus: "Price available on enquiry",
     suggestedVehicles: ["Force Urbania", "12 Seater TT", "16 Seater TT"],
   },
+  {
+    slug: "triranga-darshana",
+    title: "Triranga Darshana One Day Pilgrimage from Bangalore",
+    category: "special",
+    destination: "Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra) & Anthya Ranga (Srirangam)",
+    duration: "1 Day (One Day Trip)",
+    badge: "₹3,800 / Person • AC Volvo",
+    image: "/images/packages/pilgrimage/triranga-darshana.jpg",
+    description:
+      "Sacred one-day Triranga Darshana pilgrimage tour from Bangalore covering Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam) in a single day by AC Volvo Bus with food included at ₹3,800 per person. Fixed departure dates in December (16, 20, 25, 27) and January (1, 3, 10).",
+    highlights: [
+      "Complete 3 Ranga Darshana in One Day: Adhi Ranga, Madhya Ranga & Anthya Ranga",
+      "AC Volvo Bus comfortable group travel from Bangalore",
+      "Food Included (Satvik pure vegetarian meals during the yatra)",
+      "Fixed Departure Dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10",
+      "₹3,800/- per person all-inclusive group pilgrimage tariff",
+      "Dedicated tour coordinator & senior-friendly darshan assistance",
+    ],
+    itinerary: [
+      {
+        day: "One Day Trip",
+        title: "Bangalore → Adhi Ranga (Srirangapatna) → Madhya Ranga (Shivanasamudra) → Anthya Ranga (Srirangam)",
+        route: "Bangalore → Srirangapatna → Shivanasamudra → Srirangam → Bangalore",
+        schedule: [
+          "Early morning departure from Bangalore in a comfortable AC Volvo Bus.",
+          "First Sacred Stop — Adhi Ranga: Sri Ranganathaswamy Temple, Srirangapatna (first of the Triranga Kshetrams on the Kaveri river island).",
+          "Second Sacred Stop — Madhya Ranga: Sri Ranganathaswamy Temple, Shivanasamudra (Madhya Ranga darshan).",
+          "Third Sacred Stop — Anthya Ranga: Sri Ranganathaswamy Temple, Srirangam (the grand Anthya Ranga temple complex).",
+          "Pure vegetarian food included during the journey, followed by return transit to Bangalore.",
+        ],
+        meals: "Food Included (Vegetarian)",
+        notes: "Upcoming departure dates: December 16, 20, 25, 27 and January 1, 3, 10. Call 9901333113 or 9632721942 to book your seat.",
+      },
+    ],
+    inclusions: [
+      "Round-trip group travel from Bangalore by AC Volvo Bus",
+      "Darshan visits to Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam)",
+      "Food included during the one-day yatra",
+      "All highway tolls, commercial parking, and interstate permit charges",
+      "Experienced driver and pilgrimage tour coordination",
+    ],
+    exclusions: [
+      "Special temple darshan tickets, pooja, or archana charges paid directly at temples",
+      "Personal expenses, extra snacks, and shopping",
+    ],
+    priceStatus: "₹3,800 / Person",
+    suggestedVehicles: ["AC Volvo Bus", "Luxury Tempo Traveller (Private Group)", "Force Urbania (Private Group)"],
+    whatsappMessage:
+      "Hi Khushi Travels, I want to book seats for the Triranga Darshana One Day Trip (AC Volvo Bus, Food Included, ₹3,800/- per person). Please share seat availability for Dec/Jan dates.",
+  },
 ];
 
 // ============================================================================

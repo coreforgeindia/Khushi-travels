@@ -22,6 +22,7 @@ const fleetPages = extractPageAssets('data/fleet.ts');
 const servicePages = extractSlugs('data/services.ts');
 const routePages = extractPageAssets('data/routes.ts');
 const localityPages = extractSlugs('data/localities.ts');
+const blogPages = fs.existsSync('data/blogs.ts') ? extractPageAssets('data/blogs.ts') : [];
 const packageContent = fs.readFileSync('data/packages.ts', 'utf8');
 function extractPackagesByCategory(categoryName) {
   const start = packageContent.indexOf(`export const ${categoryName}`);
@@ -142,6 +143,12 @@ weekendPackages.forEach(({ slug, image }) => {
 });
 specialDeparturePackages.forEach(({ slug, image }) => {
   addUrl(`packages/special/${slug}`, '0.85', 'weekly', [absoluteImageUrl(image)]);
+});
+
+// 4. Blog Hub & Articles
+addUrl('blog', '0.8', 'weekly');
+blogPages.forEach(({ slug, image }) => {
+  addUrl(`blog/${slug}`, '0.8', 'weekly', [absoluteImageUrl(image)]);
 });
 
 console.log('Total URLs compiled for sitemap:', urls.length);
