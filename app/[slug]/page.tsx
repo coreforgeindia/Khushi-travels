@@ -23,7 +23,13 @@ interface LandingPageProps {
 
 export const dynamicParams = false;
 
-const HOME_URL = "/";
+co
+
+
+
+
+
+nst HOME_URL = "/";
 const HUB_SLUG = "best-travel-agency-karnataka";
 const BANGALORE_SLUG = "best-travel-agency-bangalore-karnataka";
 

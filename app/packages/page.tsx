@@ -60,15 +60,15 @@ const FEATURED_PACKAGES: FeaturedPackage[] = [
     actionLabel: "View 12 Jyotirlinga yatra",
   },
   {
-    title: "Goa Special Holiday Package (25 Dec 2026)",
-    destination: "Goa • 25 Dec 2026 Departure",
-    duration: "2 Nights / 3 Days • ₹13,999/- Per Person",
+    title: "Triranga Darshana One Day Pilgrimage",
+    destination: "Adhi Ranga, Madhya Ranga & Anthya Ranga",
+    duration: "One Day Trip • ₹3,800/- Per Person",
     description:
-      "A/C 3-Star hotel stay (3 sharing), 2 breakfasts, 2 lunches & 2 dinners, 5 water sports, DJ & disco cruise dinner, and Goa sightseeing.",
-    image: "/images/packages/goa/goa-holiday-package.webp",
-    imageAlt: "Goa Special Holiday Package departing 25 Dec 2026 at ₹13,999 per person",
-    href: "/packages/special/goa-holiday-package/",
-    actionLabel: "View Goa Special Package",
+      "Fixed-departure one-day pilgrimage from Bangalore by AC Volvo Bus with pure vegetarian food included. Travel dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10.",
+    image: "/images/packages/pilgrimage/triranga-darshana.jpg",
+    imageAlt: "Triranga Darshana One Day Trip by AC Volvo Bus at ₹3,800 per person",
+    href: "/packages/pilgrimage/triranga-darshana/",
+    actionLabel: "View Triranga Darshana",
   },
   {
     title: "Goa Coastal Road Trip Package",
@@ -208,7 +208,7 @@ export default function PackagesHubPage() {
                   Special Packages
                 </h2>
                 <p className="text-xs sm:text-sm text-gray-600 leading-relaxed mb-4">
-                  All-inclusive fixed departures like the 25 Dec 2026 Goa Holiday Package (2N/3D, ₹13,999/- per person) with stay, meals, water sports &amp; cruise.
+                  All-inclusive fixed departures like our One Day Triranga Darshana pilgrimage (AC Volvo Bus, Food Included, ₹3,800/- per person) with Dec &amp; Jan travel dates.
                 </p>
               </div>
               <Link

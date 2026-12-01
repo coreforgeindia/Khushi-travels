@@ -141,9 +141,7 @@ specialPackages.forEach(({ slug, image }) => {
 weekendPackages.forEach(({ slug, image }) => {
   addUrl(`packages/weekend/${slug}`, '0.75', 'weekly', [absoluteImageUrl(image)]);
 });
-specialDeparturePackages.forEach(({ slug, image }) => {
-  addUrl(`packages/special/${slug}`, '0.85', 'weekly', [absoluteImageUrl(image)]);
-});
+addUrl('packages/special/goa-holiday-package', '0.7', 'monthly');
 
 // 4. Blog Hub & Articles
 addUrl('blog', '0.8', 'weekly');

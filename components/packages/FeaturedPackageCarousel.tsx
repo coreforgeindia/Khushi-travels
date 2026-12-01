@@ -88,7 +88,10 @@ export default function FeaturedPackageCarousel({
             >
               <div
                 className={`relative aspect-[16/10] overflow-hidden ${
-                  pkg.image.includes("/images/packages/goa/") ? "bg-[#071f3b]" : "bg-slate-100"
+                  pkg.image.includes("/images/packages/goa/") ||
+                  pkg.image.includes("triranga-darshana")
+                    ? "bg-[#f8fafc]"
+                    : "bg-slate-100"
                 }`}
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -100,7 +103,8 @@ export default function FeaturedPackageCarousel({
                   width={640}
                   height={400}
                   className={`h-full w-full transition duration-300 ${
-                    pkg.image.includes("/images/packages/goa/")
+                    pkg.image.includes("/images/packages/goa/") ||
+                    pkg.image.includes("triranga-darshana")
                       ? "object-contain"
                       : "object-cover group-hover:scale-105"
                   }`}
