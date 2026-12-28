@@ -205,7 +205,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                     {post.relatedPackage.title}
                   </h2>
                   <p className="text-sm text-gray-600 leading-relaxed">
-                    Book your seat directly on our official pilgrimage package page. AC Volvo Bus from Bangalore, pure vegetarian food included, and ₹3,800/- per person all-inclusive tariff.
+                    Book your seats directly on our official pilgrimage package page ({post.relatedPackage.price}) with AC coach travel and end-to-end yatra coordination from Bangalore.
                   </p>
                   <div className="flex flex-wrap items-center gap-3 pt-1">
                     <Link
@@ -350,7 +350,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                 Book Your Trip with Khushi Tours &amp; Travels
               </h2>
               <p className="text-gray-200 text-sm sm:text-base leading-relaxed mb-6 max-w-2xl">
-                Reserve your seats for the Triranga Darshana One Day Trip (₹3,800/- per person, AC Volvo Bus, Food Included) or request a private Tempo Traveller / Force Urbania for your family.
+                Reserve your seats for {post.relatedPackage.title} ({post.relatedPackage.price}) or request a private Tempo Traveller / Force Urbania for your family group.
               </p>
               <div className="space-y-2 text-sm text-gray-200 mb-6">
                 <div>
@@ -380,7 +380,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   href={post.relatedPackage.href}
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full gradient-amber text-white font-bold text-sm transition-all"
                 >
-                  Open Triranga Darshana Package
+                  {post.relatedPackage.ctaLabel}
                 </Link>
               </div>
             </section>

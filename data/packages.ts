@@ -2585,6 +2585,124 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
     whatsappMessage:
       "Hi Khushi Travels, I want to book seats for the Triranga Darshana One Day Trip (AC Volvo Bus, Food Included, ₹3,800/- per person). Please share seat availability for Dec/Jan dates.",
   },
+  {
+    slug: "spiritual-maha-yatra",
+    title: "Spiritual Maha Yatra (South India Temple Tour)",
+    category: "special",
+    destination: "Panchabhoota Linga, 9 Navagraha, Nava Tirupati, Rameswaram & Kanyakumari",
+    duration: "6 Nights / 7 Days",
+    badge: "12 Feb 2027 • ₹21,999",
+    image: "/images/packages/pilgrimage/spiritual-maha-yatra.webp",
+    description:
+      "Embark on Khushi Tour & Travels' Spiritual Maha Yatra starting 12 February 2027 (6 Nights / 7 Days) at ₹21,999 per person. Covers Panchabhoota Linga Temples, 9 Navagraha Temples, Nava Tirupati Temples, Rameswaram & Dhanushkodi, and Kanyakumari Amman Temple with AC Volvo Bus transport (pushback seats), AC rooms, and Breakfast, Lunch & Dinner included.",
+    highlights: [
+      "Starting 12 February 2027 — 6 Nights / 7 Days Fixed Departure",
+      "₹21,999 per person all-inclusive South India temple pilgrimage",
+      "Panchabhoota Linga Temples & 9 Navagraha Temples darshan",
+      "Nava Tirupati Temples, Rameswaram & Dhanushkodi, and Kanyakumari Amman Temple",
+      "Volvo Bus Transport (AC & Pushback Seats) from Bangalore",
+      "AC Rooms (Comfortable Stay) with Breakfast, Lunch & Dinner included",
+    ],
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Bangalore Departure → Panchabhoota Linga Temples (Kanchipuram & Tiruvannamalai)",
+        route: "Bangalore → Kanchipuram → Tiruvannamalai",
+        schedule: [
+          "Departure from Bangalore in our AC Volvo Bus with pushback seats (Starting 12 February 2027).",
+          "Visit Ekambareswarar Temple (Prithvi / Earth Lingam) in Kanchipuram and Arunachaleswarar Temple (Agni / Fire Lingam) in Tiruvannamalai.",
+          "Meals (Breakfast, Lunch & Dinner) and comfortable AC Room stay.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 2",
+        title: "Panchabhoota Linga Temples (Chidambaram & Trichy) & Start of 9 Navagraha Circuit",
+        route: "Tiruvannamalai → Chidambaram → Trichy → Kumbakonam",
+        schedule: [
+          "Darshan at Thillai Nataraja Temple, Chidambaram (Akasha / Space Lingam) and Jambukeswarar Temple, Thiruvanaikaval (Appu / Water Lingam).",
+          "Proceed to Kumbakonam region for 9 Navagraha Temples darshan.",
+          "Evening check-in to AC rooms with dinner included.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 3",
+        title: "9 Navagraha Temples Sacred Darshan",
+        route: "Kumbakonam Navagraha Temple Circuit",
+        schedule: [
+          "Complete darshan of the revered 9 Navagraha Temples around Kumbakonam and Mayiladuthurai.",
+          "Guided temple timings and senior-friendly coach transfers.",
+          "Breakfast, Lunch & Dinner with comfortable AC Room stay.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 4",
+        title: "Rameswaram & Dhanushkodi Sacred Yatra",
+        route: "Kumbakonam → Rameswaram → Dhanushkodi",
+        schedule: [
+          "Morning transit via Pamban Bridge to Rameswaram.",
+          "Ramanathaswamy Temple darshan, 22 sacred theerthams, and excursion to Dhanushkodi.",
+          "Dinner and overnight stay in AC rooms at Rameswaram.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 5",
+        title: "Nava Tirupati Temples Darshan",
+        route: "Rameswaram → Tirunelveli / Thoothukudi (Nava Tirupati) → Kanyakumari",
+        schedule: [
+          "Early departure for the sacred Nava Tirupati Temples circuit along the Thamirabarani river.",
+          "Evening drive to Kanyakumari for overnight AC room stay.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 6",
+        title: "Kanyakumari Amman Temple, Sunrise & Vivekananda Rock",
+        route: "Kanyakumari → Madurai / Return Corridor",
+        schedule: [
+          "Sacred darshan at Kanyakumari Bhagavathy Amman Temple and Triveni Sangam coastal viewpoint.",
+          "Visit Vivekananda Rock Memorial / Thiruvalluvar Statue viewpoint before beginning return transit.",
+          "All meals (Breakfast, Lunch & Dinner) and AC room stay.",
+        ],
+        stay: "Comfortable AC Hotel Room",
+        meals: "Breakfast, Lunch & Dinner",
+      },
+      {
+        day: "Day 7",
+        title: "Return Journey & Arrival in Bangalore",
+        route: "Tamil Nadu Highway Corridor → Bangalore",
+        schedule: [
+          "Morning breakfast and smooth AC Volvo Bus return journey to Bangalore.",
+          "Drop-off in Bangalore with blessed memories of the Spiritual Maha Yatra.",
+        ],
+        meals: "Breakfast & Lunch Included",
+        notes: "Starting 12 February 2027 • 6 Nights / 7 Days • ₹21,999 per person. Call 9901333113 or 9632721942 to book your seats now.",
+      },
+    ],
+    inclusions: [
+      "Volvo Bus Transport (AC & Pushback Seats) for the entire 6 Nights / 7 Days yatra",
+      "AC Rooms (Comfortable Stay) throughout the tour",
+      "Breakfast, Lunch & Dinner included daily",
+      "Darshan circuit covering Panchabhoota Linga Temples, 9 Navagraha Temples, Nava Tirupati Temples, Rameswaram & Dhanushkodi, and Kanyakumari Amman Temple",
+      "All highway tolls, interstate permits, parking, and driver allowances",
+    ],
+    exclusions: [
+      "Special temple VIP darshan tickets, pooja, or archana fees",
+      "Boating/ferry tickets at Vivekananda Rock Memorial & personal expenses",
+    ],
+    priceStatus: "₹21,999 / Person",
+    suggestedVehicles: ["AC Volvo Bus (Pushback Seats)", "Luxury Tempo Traveller (Private Group)", "Force Urbania (Private Group)"],
+    whatsappMessage:
+      "Hi Khushi Travels, I want to book seats for the Spiritual Maha Yatra starting 12 February 2027 (6 Nights / 7 Days, ₹21,999 per person, AC Volvo Bus, AC Rooms, Breakfast/Lunch/Dinner included). Please share seat availability.",
+  },
 ];
 
 // ============================================================================

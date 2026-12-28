@@ -31,7 +31,8 @@ export default function PackageCard({
         }/${pkg.slug}/`;
   const isFlyerPoster =
     pkg.image.includes("/images/packages/goa/") ||
-    pkg.image.includes("triranga-darshana");
+    pkg.image.includes("triranga-darshana") ||
+    pkg.image.includes("spiritual-maha-yatra");
   const whatsappText = encodeURIComponent(
     `Hello Khushi Travels, I want to enquire about the ${pkg.title} (${pkg.duration}). Please share vehicle availability and quotation.`
   );

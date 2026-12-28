@@ -44,27 +44,27 @@ const HIGHLIGHTED_PACKAGES: HighlightedPackage[] = [
       "https://wa.me/919901333113?text=Hi%20Khushi%20Travels%2C%20I%20want%20to%20enquire%20about%20the%2025%20Day%2012%20Jyotirlinga%20Spiritual%20Yatra%20package.",
   },
   {
-    id: "triranga-darshana",
-    badge: "Pilgrimage Special",
-    secondaryBadge: "Dec 16,20,25,27 • Jan 1,3,10",
-    title: "Triranga Darshana",
-    duration: "One Day Trip",
-    subtitle: "Adhi Ranga • Madhya Ranga • Anthya Ranga",
+    id: "spiritual-maha-yatra",
+    badge: "Pilgrimage Package",
+    secondaryBadge: "Starting: 12 Feb 2027",
+    title: "Spiritual Maha Yatra",
+    duration: "6 Nights • 7 Days",
+    subtitle: "Panchabhoota Linga • 9 Navagraha • Nava Tirupati • Rameswaram • Kanyakumari",
     highlights: [
-      "AC Volvo Bus Travel from Bangalore",
-      "Food Included (Pure Vegetarian Meals)",
-      "Fixed Dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10",
+      "AC Rooms (Comfortable Stay) • Breakfast, Lunch & Dinner",
+      "Volvo Bus Transport (AC & Pushback Seats)",
+      "Starting 12 February 2027 • Call 9901333113 | 9632721942",
     ],
-    price: "₹3,800/-",
+    price: "₹21,999",
     priceSubtext: "Per Person",
-    image: "/images/packages/pilgrimage/triranga-darshana.jpg",
+    image: "/images/packages/pilgrimage/spiritual-maha-yatra.webp",
     imageAlt:
-      "Triranga Darshana One Day Trip by AC Volvo Bus with Food Included at ₹3,800 per person",
+      "Spiritual Maha Yatra South India Temple Tour starting 12 February 2027, 6 Nights 7 Days at ₹21,999 per person",
     imageBg: "bg-[#f8fafc]",
-    href: "/packages/pilgrimage/triranga-darshana/",
-    ctaLabel: "View Triranga Package",
+    href: "/packages/pilgrimage/spiritual-maha-yatra/",
+    ctaLabel: "View Maha Yatra Package",
     whatsappHref:
-      "https://wa.me/919901333113?text=Hi%20Khushi%20Travels%2C%20I%20want%20to%20book%20seats%20for%20the%20Triranga%20Darshana%20One%20Day%20Trip%20(AC%20Volvo%20Bus%2C%20Food%20Included%2C%20%E2%82%B93%2C800%2F-%20per%20person).",
+      "https://wa.me/919901333113?text=Hi%20Khushi%20Travels%2C%20I%20want%20to%20book%20seats%20for%20the%20Spiritual%20Maha%20Yatra%20starting%2012%20February%202027%20(6%20Nights%20%2F%207%20Days%2C%20%E2%82%B921%2C999%20per%20person).",
   },
 ];
 
@@ -87,7 +87,7 @@ export default function HomeFeaturedPackages() {
               Featured Special &amp; Pilgrimage Packages
             </h2>
             <p className="text-sm text-gray-600 mt-1 max-w-2xl">
-              Explore our flagship 25-day 12 Jyotirlinga pilgrimage and our One Day Triranga Darshana (AC Volvo Bus, Food Included) fixed-departure yatra.
+              Explore our flagship 25-day 12 Jyotirlinga pilgrimage and the 6 Nights / 7 Days Spiritual Maha Yatra starting 12 February 2027.
             </p>
           </div>
           <Link
