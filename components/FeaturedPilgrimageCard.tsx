@@ -13,6 +13,7 @@ export interface PilgrimagePackage {
   duration: string;
   highlights: [string, string];
   price: string;
+  originalPrice?: string;
   priceNote?: string;
   image: string;
   imageAlt: string;
@@ -30,7 +31,8 @@ export const PILGRIMAGE_PACKAGES: PilgrimagePackage[] = [
       "AC Volvo Coach Transit",
       "3-Star Deluxe Stays & Satvik Meals",
     ],
-    price: "₹1,49,999",
+    originalPrice: "₹1,25,000",
+    price: "₹1,20,000",
     image: "/images/destinations/12-jyotirlinga-shiva.jpg",
     imageAlt: "12 Jyotirlinga Spiritual Yatra - Proposed All-India Pilgrimage Circuit",
     href: "/packages/pilgrimage/12-jyotirlinga-yatra/",
@@ -611,9 +613,16 @@ export default function FeaturedPilgrimageCard() {
                           <span className="text-[9.5px] uppercase font-bold tracking-wider text-amber-300/80">
                             Package Fare
                           </span>
-                          <span className="text-sm sm:text-base font-bold text-white leading-tight">
-                            {pkg.price}
-                          </span>
+                          <div className="flex items-baseline gap-1.5">
+                            {pkg.originalPrice && (
+                              <span className="text-xs text-white/60 line-through">
+                                {pkg.originalPrice}
+                              </span>
+                            )}
+                            <span className="text-sm sm:text-base font-bold text-white leading-tight">
+                              {pkg.price}
+                            </span>
+                          </div>
                         </div>
                         <Link
                           href={pkg.href}
@@ -703,8 +712,15 @@ export default function FeaturedPilgrimageCard() {
                               Fare on enquiry
                             </div>
                           ) : (
-                            <div className="text-lg md:text-xl xl:text-[22px] font-bold text-white tracking-tight mt-0.5 leading-tight">
-                              {pkg.price}
+                            <div className="flex items-baseline gap-2 mt-0.5 flex-wrap">
+                              {pkg.originalPrice && (
+                                <span className="text-sm text-white/60 line-through font-medium">
+                                  {pkg.originalPrice}
+                                </span>
+                              )}
+                              <span className="text-lg md:text-xl xl:text-[22px] font-bold text-white tracking-tight leading-tight">
+                                {pkg.price}
+                              </span>
                             </div>
                           )}
                         </div>

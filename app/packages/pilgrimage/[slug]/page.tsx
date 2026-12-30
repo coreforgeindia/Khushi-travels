@@ -12,7 +12,6 @@ import PackageItinerary from "@/components/packages/PackageItinerary";
 import PackageInclusions from "@/components/packages/PackageInclusions";
 import PackageEnquiryCTA from "@/components/packages/PackageEnquiryCTA";
 import PackageCard from "@/components/packages/PackageCard";
-import PilgrimagePaymentOffer from "@/components/PilgrimagePaymentOffer";
 import { getAssetPath } from "@/lib/assets";
 import {
   createSeoTitle,
@@ -193,8 +192,8 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
               src={getAssetPath(pkg.image)}
               alt={pkg.title}
               className="w-full h-full object-cover opacity-20 filter blur-xs"
-            loading="lazy"
-            decoding="async"
+              loading="lazy"
+              decoding="async"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#1a365d] via-[#1a365d]/80 to-transparent"></div>
           </div>
@@ -209,11 +208,11 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
               ]}
             />
 
-                <p className="mt-6 mb-3 text-sm font-semibold text-amber-300">
-                  {pkg.duration} | {pkg.destination}
-                </p>
+            <p className="mt-6 mb-3 text-sm font-semibold text-amber-300">
+              {pkg.duration} | {pkg.destination}
+            </p>
 
-                <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 leading-tight tracking-tight">
+            <h1 className="font-heading text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4 leading-tight tracking-tight">
               {pkg.title}
             </h1>
 
@@ -258,8 +257,6 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
             </div>
           </div>
         </div>
-
-        {is12Jyotirlinga && <PilgrimagePaymentOffer />}
 
         {/* Content Body */}
         <div className="container-custom max-w-5xl mx-auto py-12 px-4">
@@ -624,8 +621,8 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                       {isTrirangaDarshana
                         ? "Food Included (Pure Veg)"
                         : isSpiritualMahaYatra
-                        ? "Breakfast, Lunch & Dinner"
-                        : "Satvik Pure Vegetarian"}
+                          ? "Breakfast, Lunch & Dinner"
+                          : "Satvik Pure Vegetarian"}
                     </span>
                   </div>
                   <div className="flex items-center justify-between">
@@ -634,8 +631,8 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                       {isTrirangaDarshana
                         ? "AC Volvo Bus"
                         : isSpiritualMahaYatra
-                        ? "AC Rooms (Comfortable Stay)"
-                        : "Clean 3-Star AC Rooms"}
+                          ? "AC Rooms (Comfortable Stay)"
+                          : "Clean 3-Star AC Rooms"}
                     </span>
                   </div>
                   <div className="flex items-center justify-between">
@@ -646,8 +643,8 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                       {isTrirangaDarshana
                         ? "Same-Day Return"
                         : isSpiritualMahaYatra
-                        ? "Volvo Bus (AC & Pushback)"
-                        : "Paced Rest Intervals"}
+                          ? "Volvo Bus (AC & Pushback)"
+                          : "Paced Rest Intervals"}
                     </span>
                   </div>
                 </div>

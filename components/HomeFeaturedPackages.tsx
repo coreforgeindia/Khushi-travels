@@ -11,6 +11,7 @@ interface HighlightedPackage {
   subtitle: string;
   highlights: string[];
   price: string;
+  originalPrice?: string;
   priceSubtext: string;
   image: string;
   imageAlt: string;
@@ -24,7 +25,7 @@ const HIGHLIGHTED_PACKAGES: HighlightedPackage[] = [
   {
     id: "12-jyotirlinga",
     badge: "Pilgrimage Package",
-    secondaryBadge: "3% Off Nov • EMI Plans",
+    secondaryBadge: "Offer Price",
     title: "12 Jyotirlinga Spiritual Yatra",
     duration: "25 Days / 24 Nights",
     subtitle: "12 Jyotirlingas • Mathura, Ayodhya, Gaya & Puri",
@@ -33,8 +34,9 @@ const HIGHLIGHTED_PACKAGES: HighlightedPackage[] = [
       "AC Volvo Coach Transit & 3-Star Deluxe Stays",
       "3-Time Pure Veg Satvik Meals Included",
     ],
-    price: "₹1,49,999",
-    priceSubtext: "Proposed All-India Yatra",
+    originalPrice: "₹1,25,000",
+    price: "₹1,20,000",
+    priceSubtext: "Offer Price",
     image: "/images/destinations/12-jyotirlinga-shiva.jpg",
     imageAlt: "12 Jyotirlinga Spiritual Yatra package poster",
     imageBg: "bg-[#0b1322]",
@@ -156,9 +158,16 @@ export default function HomeFeaturedPackages() {
                     <span className="text-[10px] uppercase font-bold tracking-wider text-gray-500 block">
                       {pkg.priceSubtext}
                     </span>
-                    <span className="font-heading text-xl font-extrabold text-brand-navy">
-                      {pkg.price}
-                    </span>
+                    <div className="flex items-baseline gap-2 flex-wrap">
+                      {pkg.originalPrice && (
+                        <span className="font-heading text-sm font-semibold text-gray-400 line-through">
+                          {pkg.originalPrice}
+                        </span>
+                      )}
+                      <span className="font-heading text-xl font-extrabold text-brand-navy">
+                        {pkg.price}
+                      </span>
+                    </div>
                   </div>
 
                   <div className="flex items-center gap-2">

@@ -5,7 +5,6 @@ import ServiceCoverage from "@/components/ServiceCoverage";
 import ItineraryDaysAccordion from "@/components/ItineraryDaysAccordion";
 import SpiritualEnquiryForm from "@/components/SpiritualEnquiryForm";
 import TravelNoticeTicker from "@/components/TravelNoticeTicker";
-import PilgrimagePaymentOffer from "@/components/PilgrimagePaymentOffer";
 import { getAssetPath, getResponsiveImageProps } from "@/lib/assets";
 import { SITE_URL } from "@/lib/seo";
 
@@ -477,8 +476,6 @@ export default function SpiritualPilgrimagePage() {
       </section>
 
       {/* ===== THE 12 DWADASHA JYOTIRLINGAS CIRCUIT ===== */}
-      <PilgrimagePaymentOffer />
-
       <section className="bg-white section-py" id="jyotirlingas">
         <div className="container-custom">
           <div className="text-center max-w-3xl mx-auto mb-12">

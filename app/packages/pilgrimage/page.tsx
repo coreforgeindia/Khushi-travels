@@ -6,7 +6,6 @@ import PackageBreadcrumbs from "@/components/packages/PackageBreadcrumbs";
 import PackageCategoryHeader from "@/components/packages/PackageCategoryHeader";
 import PackageGrid from "@/components/packages/PackageGrid";
 import PackageEnquiryCTA from "@/components/packages/PackageEnquiryCTA";
-import PilgrimagePaymentOffer from "@/components/PilgrimagePaymentOffer";
 import { getAssetPath } from "@/lib/assets";
 import SpecialOfferSticker from "@/components/SpecialOfferSticker";
 import { getOpenGraphImage } from "@/lib/seo";
@@ -153,8 +152,6 @@ export default function SpecialPackagesPage() {
               </div>
             </div>
           )}
-
-          {flagshipJyotirlinga && <PilgrimagePaymentOffer />}
 
           {/* Other Pilgrimage Packages */}
           <div className="mb-16">

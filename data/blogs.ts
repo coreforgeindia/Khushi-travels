@@ -549,7 +549,7 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedPackage: {
       title: "12 Jyotirlinga Spiritual Yatra (25 Days / 24 Nights)",
       href: "/packages/pilgrimage/12-jyotirlinga-yatra/",
-      price: "₹1,49,999 / Person",
+      price: "₹1,20,000 / Person",
       ctaLabel: "View 12 Jyotirlinga Package",
     },
     internalLinks: [

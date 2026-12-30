@@ -475,7 +475,8 @@ export default function TourPackagesPage() {
                     <div>
                       <span className="text-xs uppercase font-bold text-brand-amber tracking-wider block">Pricing</span>
                       <div className="flex items-baseline gap-2.5 flex-wrap">
-                        <span className="text-lg md:text-xl font-heading font-semibold text-white">₹1,49,999</span>
+                        <span className="text-sm text-white/60 line-through">₹1,25,000</span>
+                        <span className="text-lg md:text-xl font-heading font-semibold text-white">₹1,20,000</span>
                       </div>
                     </div>
                     <div className="flex flex-wrap items-center gap-2.5">
