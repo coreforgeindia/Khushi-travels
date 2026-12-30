@@ -93,7 +93,7 @@ export default function GoaSpecialEnquiryForm() {
         Book / Enquire on WhatsApp &rarr;
       </button>
       <p className="text-[11px] text-white/60 text-center">
-        Direct booking desk: +91 99013 33113 &bull; +91 96327 21942
+        Direct booking desk: +91 99013 33113
       </p>
     </form>
   );

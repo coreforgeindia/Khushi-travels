@@ -53,7 +53,7 @@ const HIGHLIGHTED_PACKAGES: HighlightedPackage[] = [
     highlights: [
       "AC Rooms (Comfortable Stay) • Breakfast, Lunch & Dinner",
       "Volvo Bus Transport (AC & Pushback Seats)",
-      "Starting 12 February 2027 • Call 9901333113 | 9632721942",
+      "Starting 12 February 2027 • Call 9901333113",
     ],
     price: "₹21,999",
     priceSubtext: "Per Person",

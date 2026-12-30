@@ -331,7 +331,7 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                       </span>
                     </div>
                     <div className="pt-1 flex flex-wrap items-center gap-4 text-xs text-gray-600">
-                      <span>Book Your Seats Now: <strong className="text-[#1a365d]">9901333113</strong> | <strong className="text-[#1a365d]">9632721942</strong></span>
+                      <span>Book Your Seats Now: <strong className="text-[#1a365d]">9901333113</strong></span>
                       <Link
                         href="/blog/spiritual-maha-yatra-south-india-temple-tour-from-bangalore/"
                         className="text-amber-700 font-bold hover:underline"
@@ -394,21 +394,18 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
 
                   <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
                     <div className="text-xs font-bold text-[#1a365d] uppercase tracking-wider">
-                      Upcoming Travel Dates (₹3,800/- Per Person)
+                      Upcoming Travel Date (₹3,800/- Per Person)
                     </div>
                     <div className="flex flex-wrap gap-2 text-xs">
                       <span className="px-3 py-1 rounded-full bg-white border border-slate-200 font-semibold text-[#1a365d]">
-                        December: 16, 20, 25, 27
-                      </span>
-                      <span className="px-3 py-1 rounded-full bg-white border border-slate-200 font-semibold text-[#1a365d]">
-                        January: 1, 3, 10
+                        January 10
                       </span>
                       <span className="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 font-semibold text-emerald-800">
                         AC Volvo Bus • Food Included
                       </span>
                     </div>
                     <div className="pt-1 flex flex-wrap items-center gap-4 text-xs text-gray-600">
-                      <span>Booking Helpline: <strong className="text-[#1a365d]">9901333113</strong> | <strong className="text-[#1a365d]">9632721942</strong></span>
+                      <span>Booking Helpline: <strong className="text-[#1a365d]">9901333113</strong></span>
                       <Link
                         href="/blog/triranga-darshana-one-day-trip-from-bangalore/"
                         className="text-amber-700 font-bold hover:underline"

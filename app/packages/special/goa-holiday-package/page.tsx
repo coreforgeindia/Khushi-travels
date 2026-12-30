@@ -261,10 +261,6 @@ export default function GoaSpecialPackagePage() {
             <a href="tel:+919901333113" className="font-bold underline hover:text-amber-700">
               +91 99013 33113
             </a>{" "}
-            or{" "}
-            <a href="tel:+919632721942" className="font-bold underline hover:text-amber-700">
-              +91 96327 21942
-            </a>{" "}
             for seat availability, boarding details, and complete trip schedule.
           </p>
           <Link

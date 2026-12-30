@@ -94,7 +94,7 @@ export default function SpecialOffersPackagesPage() {
                     Fixed Departure Pilgrimage
                   </span>
                   <span className="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-amber-300 border border-white/15">
-                    Dec 16, 20, 25, 27 • Jan 1, 3, 10
+                    January 10
                   </span>
                 </div>
 

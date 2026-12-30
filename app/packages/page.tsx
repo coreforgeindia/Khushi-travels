@@ -64,7 +64,7 @@ const FEATURED_PACKAGES: FeaturedPackage[] = [
     destination: "Adhi Ranga, Madhya Ranga & Anthya Ranga",
     duration: "One Day Trip • ₹3,800/- Per Person",
     description:
-      "Fixed-departure one-day pilgrimage from Bangalore by AC Volvo Bus with pure vegetarian food included. Travel dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10.",
+      "Fixed-departure one-day pilgrimage from Bangalore by AC Volvo Bus with pure vegetarian food included. Travel date: January 10.",
     image: "/images/packages/pilgrimage/triranga-darshana.jpg",
     imageAlt: "Triranga Darshana One Day Trip by AC Volvo Bus at ₹3,800 per person",
     href: "/packages/pilgrimage/triranga-darshana/",

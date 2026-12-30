@@ -2211,14 +2211,14 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
       "Guide Charges & personal pooja dakshina.",
       "Anything not specifically mentioned in the inclusions.",
     ],
-    priceStatus: "₹17,900 / Person",
+    priceStatus: "₹34,000 / Person (Flight Package)",
     suggestedVehicles: [
       "20 Seater Luxury Tempo Traveller",
       "Force Urbania 17 Seater",
       "Executive Luxury Bus",
     ],
     whatsappMessage:
-      "Hi Khushi Travels, I want to enquire about the Kashi, Triveni, Ayodhya Yatra package (3N/4D, 16 Adults, ₹17,900 per person).",
+      "Hi Khushi Travels, I want to enquire about the Kashi, Triveni, Ayodhya Yatra flight package (3N/4D, 16 Adults, ₹34,000 per person).",
   },
   {
     slug: "12-jyotirlinga-yatra",
@@ -2544,12 +2544,12 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
     badge: "₹3,800 / Person • AC Volvo",
     image: "/images/packages/pilgrimage/triranga-darshana.jpg",
     description:
-      "Sacred one-day Triranga Darshana pilgrimage tour from Bangalore covering Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam) in a single day by AC Volvo Bus with food included at ₹3,800 per person. Fixed departure dates in December (16, 20, 25, 27) and January (1, 3, 10).",
+      "Sacred one-day Triranga Darshana pilgrimage tour from Bangalore covering Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam) in a single day by AC Volvo Bus with food included at ₹3,800 per person. Fixed departure date: January 10.",
     highlights: [
       "Complete 3 Ranga Darshana in One Day: Adhi Ranga, Madhya Ranga & Anthya Ranga",
       "AC Volvo Bus comfortable group travel from Bangalore",
       "Food Included (Satvik pure vegetarian meals during the yatra)",
-      "Fixed Departure Dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10",
+      "Fixed Departure Date: January 10",
       "₹3,800/- per person all-inclusive group pilgrimage tariff",
       "Dedicated tour coordinator & senior-friendly darshan assistance",
     ],
@@ -2566,7 +2566,7 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
           "Pure vegetarian food included during the journey, followed by return transit to Bangalore.",
         ],
         meals: "Food Included (Vegetarian)",
-        notes: "Upcoming departure dates: December 16, 20, 25, 27 and January 1, 3, 10. Call 9901333113 or 9632721942 to book your seat.",
+        notes: "Upcoming departure date: January 10. Call 9901333113 to book your seat.",
       },
     ],
     inclusions: [
@@ -2583,7 +2583,7 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
     priceStatus: "₹3,800 / Person",
     suggestedVehicles: ["AC Volvo Bus", "Luxury Tempo Traveller (Private Group)", "Force Urbania (Private Group)"],
     whatsappMessage:
-      "Hi Khushi Travels, I want to book seats for the Triranga Darshana One Day Trip (AC Volvo Bus, Food Included, ₹3,800/- per person). Please share seat availability for Dec/Jan dates.",
+      "Hi Khushi Travels, I want to book seats for the Triranga Darshana One Day Trip (AC Volvo Bus, Food Included, ₹3,800/- per person). Please share seat availability for the January 10 departure.",
   },
   {
     slug: "spiritual-maha-yatra",
@@ -2684,7 +2684,7 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
           "Drop-off in Bangalore with blessed memories of the Spiritual Maha Yatra.",
         ],
         meals: "Breakfast & Lunch Included",
-        notes: "Starting 12 February 2027 • 6 Nights / 7 Days • ₹21,999 per person. Call 9901333113 or 9632721942 to book your seats now.",
+        notes: "Starting 12 February 2027 • 6 Nights / 7 Days • ₹21,999 per person. Call 9901333113 to book your seats now.",
       },
     ],
     inclusions: [
@@ -2716,7 +2716,7 @@ export const SPECIAL_DEPARTURE_PACKAGES: DetailedPackage[] = [
     href: "/packages/pilgrimage/triranga-darshana/",
     destination: "Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra) & Anthya Ranga (Srirangam)",
     duration: "1 Day (One Day Trip)",
-    badge: "Dec 16,20,25,27 • Jan 1,3,10",
+    badge: "Jan 10 Departure",
     image: "/images/packages/pilgrimage/triranga-darshana.jpg",
     description:
       "Sacred one-day Triranga Darshana pilgrimage tour from Bangalore covering Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam) by AC Volvo Bus with food included at ₹3,800/- per person.",
@@ -2724,8 +2724,8 @@ export const SPECIAL_DEPARTURE_PACKAGES: DetailedPackage[] = [
       "All 3 Ranga Shrines in One Day: Adhi Ranga, Madhya Ranga & Anthya Ranga",
       "AC Volvo Bus comfortable group travel from Bangalore",
       "Food Included (Pure Vegetarian meals during the yatra)",
-      "Fixed Departure Dates: Dec 16, 20, 25, 27 & Jan 1, 3, 10",
-      "Booking Helpline: 9901333113 | 9632721942",
+      "Fixed Departure Date: January 10",
+      "Booking Helpline: 9901333113",
     ],
     itinerary: [
       {

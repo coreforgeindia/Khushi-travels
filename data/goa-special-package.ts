@@ -39,7 +39,6 @@ export const GOA_SPECIAL_PACKAGE = {
     "Khushi Tour and Travels Goa Holiday Package — 25 Dec 2026, 2 Nights 3 Days, ₹13,999 per person",
   contactPhones: [
     { display: "+91 99013 33113", tel: "+919901333113" },
-    { display: "+91 96327 21942", tel: "+919632721942" },
   ],
   stayDetails: {
     heading: "A/C 3-Star Hotel Stay (3 Sharing)",
@@ -150,7 +149,7 @@ export const GOA_SPECIAL_PACKAGE = {
     {
       question: "How do I confirm seats, pickup point, and the day-wise schedule?",
       answer:
-        "Call +91 99013 33113 or +91 96327 21942, or submit the WhatsApp enquiry form on this page to receive the full day-wise schedule, boarding details, and seat confirmation.",
+        "Call +91 99013 33113, or submit the WhatsApp enquiry form on this page to receive the full day-wise schedule, boarding details, and seat confirmation.",
     },
   ] satisfies GoaFaqItem[],
 };

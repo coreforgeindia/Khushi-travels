@@ -357,10 +357,6 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
                   <strong className="text-amber-300">Call / WhatsApp:</strong>{" "}
                   <a href="tel:+919901333113" className="underline hover:text-white">
                     +91 99013 33113
-                  </a>{" "}
-                  |{" "}
-                  <a href="tel:+919632721942" className="underline hover:text-white">
-                    +91 96327 21942
                   </a>
                 </div>
                 <div>

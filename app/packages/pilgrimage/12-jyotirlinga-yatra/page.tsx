@@ -419,8 +419,11 @@ export default function SpiritualPilgrimagePage() {
             {/* Pricing & Action Strip */}
             <div className="bg-white/10 backdrop-blur-lg border border-white/20 p-3 sm:p-4 lg:p-4 rounded-xl sm:rounded-2xl max-w-2xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2.5 sm:gap-4 text-left">
               <div>
-                <span className="text-[10px] sm:text-xs uppercase font-bold text-brand-amber tracking-wider block">Pricing Notice</span>
-                <p className="text-sm sm:text-lg lg:text-xl font-bold text-white mt-0.5 leading-snug">Contact us for the confirmed package price.</p>
+                <span className="text-[10px] sm:text-xs uppercase font-bold text-brand-amber tracking-wider block">Offer Price</span>
+                <div className="flex items-baseline gap-2.5 mt-0.5 flex-wrap">
+                  <span className="text-sm sm:text-base text-white/60 line-through font-medium">₹1,25,000</span>
+                  <span className="text-lg sm:text-2xl font-heading font-bold text-white">₹1,20,000</span>
+                </div>
                 <p className="text-[10.5px] sm:text-xs text-white/60 mt-0.5 sm:mt-1">Official itemized quotation and departure dates provided on request.</p>
               </div>
               <div className="flex flex-row items-center gap-2 sm:gap-3 w-full sm:w-auto">

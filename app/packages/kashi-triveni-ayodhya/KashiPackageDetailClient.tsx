@@ -161,7 +161,7 @@ export default function KashiPackageDetailClient({
     {
       question: "What is the B2B package cost and how is it calculated?",
       answer:
-        "The package cost is ₹17,900 per person, calculated for a private group of 16 adults traveling together. Accommodation is arranged across 08 3-Star Premium Deluxe double-sharing rooms in a comfortable, all-inclusive pilgrimage itinerary.",
+        "The flight package cost is ₹34,000 per person, calculated for a private group of 16 adults traveling together. Accommodation is arranged across 08 3-Star Premium Deluxe double-sharing rooms in a comfortable, all-inclusive pilgrimage itinerary.",
     },
     {
       question: "Which accommodations are provided for this pilgrimage?",
@@ -304,7 +304,7 @@ export default function KashiPackageDetailClient({
                       </span>
                       <div className="flex items-baseline gap-1.5 mt-0.5">
                         <span className="text-2xl sm:text-3xl font-extrabold text-[#1a365d] tracking-tight">
-                          ₹17,900
+                          ₹34,000
                         </span>
                         <span className="text-xs sm:text-sm font-semibold text-slate-500">
                           / Person
@@ -312,7 +312,7 @@ export default function KashiPackageDetailClient({
                       </div>
                     </div>
                     <span className="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200">
-                      All-inclusive
+                      Flight Package
                     </span>
                   </div>
 
@@ -1103,7 +1103,7 @@ export default function KashiPackageDetailClient({
               From Varanasi to Lucknow
             </span>
             <div className="flex items-baseline gap-1">
-              <span className="text-base font-bold text-[#1a365d]">₹17,900</span>
+              <span className="text-base font-bold text-[#1a365d]">₹34,000</span>
               <span className="text-[10px] text-slate-500">/ person</span>
             </div>
           </div>

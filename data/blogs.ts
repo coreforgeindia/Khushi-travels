@@ -90,7 +90,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         label: "Fixed Departure Dates",
         value:
-          "December 16, 20, 25, 27 and January 1, 3, 10. Advance seat booking recommended due to limited Volvo seats.",
+          "January 10. Advance seat booking recommended due to limited Volvo seats.",
       },
     ],
     tableSection: {
@@ -150,7 +150,7 @@ export const BLOG_POSTS: BlogPost[] = [
           {
             title: "Confirm Boarding & Senior-Friendly Needs",
             detail:
-              "Call 9901333113 or 9632721942 at booking time to confirm your Bangalore boarding point and any senior citizen seating preferences.",
+              "Call 9901333113 at booking time to confirm your Bangalore boarding point and any senior citizen seating preferences.",
           },
         ],
       },
@@ -178,7 +178,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "What are the upcoming travel dates for Triranga Darshana?",
         answer:
-          "Scheduled fixed departure dates are December 16, 20, 25, and 27, and January 1, 3, and 10. Call 9901333113 or 9632721942 to reserve your seats early.",
+          "Scheduled fixed departure date is January 10. Call 9901333113 to reserve your seats early.",
       },
       {
         question: "Is food included in the ₹3,800 Triranga Darshana tour?",
@@ -324,7 +324,7 @@ export const BLOG_POSTS: BlogPost[] = [
           {
             title: "Confirm Seats for the 12 February 2027 Departure",
             detail:
-              "Fixed-departure AC Volvo seats fill quickly for February's pleasant winter-to-spring pilgrimage window. Call 9901333113 or 9632721942 early.",
+              "Fixed-departure AC Volvo seats fill quickly for February's pleasant winter-to-spring pilgrimage window. Call 9901333113 early.",
           },
           {
             title: "Review the ₹21,999 Per Person Inclusions",
@@ -370,7 +370,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "How do I book seats for the 12 February 2027 Spiritual Maha Yatra?",
         answer:
-          "You can call 9901333113 or 9632721942, or message Khushi Tours & Travels on WhatsApp to reserve your AC Volvo Bus seats.",
+          "You can call 9901333113, or message Khushi Tours & Travels on WhatsApp to reserve your AC Volvo Bus seats.",
       },
     ],
     relatedPackage: {

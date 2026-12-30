@@ -45,7 +45,7 @@ export const PILGRIMAGE_PACKAGES: PilgrimagePackage[] = [
       "3 Sacred Boat Rides Included",
       "20-Seater AC Luxury Tempo Traveller",
     ],
-    price: "₹17,900 / Person",
+    price: "₹34,000 / Person (Flight Package)",
     image: "/images/destinations/varanasi-ganga-aarti.jpg",
     imageAlt: "Kashi Triveni Ayodhya Yatra - Illuminated Dashashwamedh Ghat Evening Ganga Aarti Varanasi",
     href: "/packages/pilgrimage/kashi-triveni-ayodhya/",
