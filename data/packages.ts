@@ -2560,9 +2560,9 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
         route: "Bangalore → Srirangapatna → Shivanasamudra → Srirangam → Bangalore",
         schedule: [
           "Early morning departure from Bangalore in a comfortable AC Volvo Bus.",
-          "First Sacred Stop — Adhi Ranga: Sri Ranganathaswamy Temple, Srirangapatna (first of the Triranga Kshetrams on the Kaveri river island).",
-          "Second Sacred Stop — Madhya Ranga: Sri Ranganathaswamy Temple, Shivanasamudra (Madhya Ranga darshan).",
-          "Third Sacred Stop — Anthya Ranga: Sri Ranganathaswamy Temple, Srirangam (the grand Anthya Ranga temple complex).",
+          "First Sacred Stop: Adhi Ranga (Sri Ranganathaswamy Temple, Srirangapatna, first of the Triranga Kshetrams on the Kaveri river island).",
+          "Second Sacred Stop: Madhya Ranga (Sri Ranganathaswamy Temple, Shivanasamudra, Madhya Ranga darshan).",
+          "Third Sacred Stop: Anthya Ranga (Sri Ranganathaswamy Temple, Srirangam, the grand Anthya Ranga temple complex).",
           "Pure vegetarian food included during the journey, followed by return transit to Bangalore.",
         ],
         meals: "Food Included (Vegetarian)",
@@ -2596,7 +2596,7 @@ export const SPECIAL_PACKAGES: DetailedPackage[] = [
     description:
       "Embark on Khushi Tour & Travels' Spiritual Maha Yatra starting 12 February 2027 (6 Nights / 7 Days) at ₹21,999 per person. Covers Panchabhoota Linga Temples, 9 Navagraha Temples, Nava Tirupati Temples, Rameswaram & Dhanushkodi, and Kanyakumari Amman Temple with AC Volvo Bus transport (pushback seats), AC rooms, and Breakfast, Lunch & Dinner included.",
     highlights: [
-      "Starting 12 February 2027 — 6 Nights / 7 Days Fixed Departure",
+      "Starting 12 February 2027: 6 Nights / 7 Days Fixed Departure",
       "₹21,999 per person all-inclusive South India temple pilgrimage",
       "Panchabhoota Linga Temples & 9 Navagraha Temples darshan",
       "Nava Tirupati Temples, Rameswaram & Dhanushkodi, and Kanyakumari Amman Temple",

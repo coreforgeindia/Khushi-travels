@@ -36,7 +36,7 @@ export const GOA_SPECIAL_PACKAGE = {
   priceUnit: "Per Person",
   heroImage: "/images/packages/goa/goa-holiday-package.webp",
   heroImageAlt:
-    "Khushi Tour and Travels Goa Holiday Package — 25 Dec 2026, 2 Nights 3 Days, ₹13,999 per person",
+    "Khushi Tour and Travels Goa Holiday Package: 25 Dec 2026, 2 Nights 3 Days, ₹13,999 per person",
   contactPhones: [
     { display: "+91 99013 33113", tel: "+919901333113" },
   ],
@@ -66,7 +66,7 @@ export const GOA_SPECIAL_PACKAGE = {
     ] satisfies GoaActivityHighlight[],
   },
   cruiseDinner: {
-    heading: "Cruise Dinner — A Magical Evening on the Goa Waters",
+    heading: "Cruise Dinner: A Magical Evening on the Goa Waters",
     poster: "/images/packages/goa/goa-cruise-dinner.webp",
     posterAlt:
       "Goa Cruise Dinner featuring DJ and Disco Floor, Unlimited Veg and Non-Veg Dinner, and 1 Beer or Soft Drink",
@@ -96,13 +96,13 @@ export const GOA_SPECIAL_PACKAGE = {
   posters: [
     {
       src: "/images/packages/goa/goa-holiday-package.webp",
-      alt: "Goa Holiday Package overview flyer — 25 Dec 2026, 2 Nights 3 Days, ₹13,999 per person",
+      alt: "Goa Holiday Package overview flyer: 25 Dec 2026, 2 Nights 3 Days, ₹13,999 per person",
       title: "Package Overview",
       caption: "25 Dec 2026 • 2 Nights / 3 Days • ₹13,999/- Per Person",
     },
     {
       src: "/images/packages/goa/goa-hotel-stay-food.webp",
-      alt: "Goa Hotel Stay & Food flyer — A/C 3-Star Hotel Stay (3 Sharing), 2 Breakfasts, 2 Lunches, 2 Dinners",
+      alt: "Goa Hotel Stay & Food flyer: A/C 3-Star Hotel Stay (3 Sharing), 2 Breakfasts, 2 Lunches, 2 Dinners",
       title: "Hotel Stay & Meals",
       caption: "A/C 3-Star Hotel (3 Sharing) + 2 Breakfasts, 2 Lunches & 2 Dinners",
     },
@@ -114,13 +114,13 @@ export const GOA_SPECIAL_PACKAGE = {
     },
     {
       src: "/images/packages/goa/goa-cruise-dinner.webp",
-      alt: "Goa Cruise Dinner flyer — DJ & Disco, Unlimited Veg & Non-Veg Dinner + 1 Drink",
+      alt: "Goa Cruise Dinner flyer: DJ & Disco, Unlimited Veg & Non-Veg Dinner + 1 Drink",
       title: "Cruise Dinner",
       caption: "DJ & Disco Floor + Unlimited Veg/Non-Veg Dinner + 1 Beer or Soft Drink",
     },
     {
       src: "/images/packages/goa/goa-sightseeing.webp",
-      alt: "Goa Sightseeing flyer — Chapora Fort, Fontainhas Lane, Historic Churches, Parra Road, Beaches",
+      alt: "Goa Sightseeing flyer: Chapora Fort, Fontainhas Lane, Historic Churches, Parra Road, Beaches",
       title: "Goa Sightseeing",
       caption: "Chapora Fort, Fontainhas, Historic Churches, Parra Road & Beaches",
     },

@@ -75,7 +75,7 @@ export const BLOG_POSTS: BlogPost[] = [
     imageAlt:
       "Triranga Darshana One Day Trip by AC Volvo Bus with Food Included at ₹3,800 per person - Khushi Tours & Travels",
     directAnswer:
-      "Triranga Darshana is a sacred one-day pilgrimage from Bangalore covering all three Kaveri river-island Ranganathaswamy temples—Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam)—in a single day. Khushi Tours & Travels operates fixed-departure AC Volvo Bus trips with food included at ₹3,800 per person.",
+      "Triranga Darshana is a sacred one-day pilgrimage from Bangalore covering all three Kaveri river-island Ranganathaswamy temples: Adhi Ranga (Srirangapatna), Madhya Ranga (Shivanasamudra), and Anthya Ranga (Srirangam) in a single day. Khushi Tours & Travels operates fixed-departure AC Volvo Bus trips with food included at ₹3,800 per person.",
     quickOverview: [
       {
         label: "Three Sacred Shrines",
@@ -130,7 +130,7 @@ export const BLOG_POSTS: BlogPost[] = [
       subtopicA: {
         heading: "How the One-Day Triranga Darshana Schedule Works from Bangalore",
         paragraphs: [
-          "Departing early from Bangalore—including convenient coordination for North Bengaluru devotees around Kodigehalli, Vidyaranyapura, Yelahanka, and Hebbal—our AC Volvo Bus takes the Mysuru corridor toward Srirangapatna for Adhi Ranga darshan first.",
+          "Departing early from Bangalore, with convenient coordination for North Bengaluru devotees around Kodigehalli, Vidyaranyapura, Yelahanka, and Hebbal, our AC Volvo Bus takes the Mysuru corridor toward Srirangapatna for Adhi Ranga darshan first.",
           "From Srirangapatna, the coach proceeds to Shivanasamudra for Madhya Ranga darshan and then continues across the Karnataka–Tamil Nadu border to Srirangam for Anthya Ranga darshan before returning to Bangalore. Traveling together in one AC Volvo coach avoids multi-vehicle fatigue and parking delays.",
         ],
       },
@@ -314,7 +314,7 @@ export const BLOG_POSTS: BlogPost[] = [
       subtopicA: {
         heading: "Why Travel by AC Volvo Bus with Pushback Seats for a 7-Day South India Yatra?",
         paragraphs: [
-          "Covering Tamil Nadu's temple belts—from Kanchipuram and Kumbakonam down to Rameswaram, Nava Tirupati, and Kanyakumari—involves over 2,000 km of highway and temple-town driving. Booking individual cabs or trains between 20+ temples is exhausting, especially for senior citizens.",
+          "Covering Tamil Nadu's temple belts, from Kanchipuram and Kumbakonam down to Rameswaram, Nava Tirupati, and Kanyakumari, involves over 2,000 km of highway and temple-town driving. Booking individual cabs or trains between 20+ temples is exhausting, especially for senior citizens.",
           "Our Spiritual Maha Yatra departs Bangalore on 12 February 2027 in a dedicated AC Volvo Bus with pushback seats, paired with comfortable AC hotel rooms and freshly served Breakfast, Lunch, and Dinner every day so families can focus purely on darshan.",
         ],
       },
@@ -342,7 +342,7 @@ export const BLOG_POSTS: BlogPost[] = [
     experienceSection: {
       heading: "Designed for Devotees, Families & Senior Citizens",
       paragraphs: [
-        "Every Spiritual Maha Yatra itinerary is paced around temple darshan timings—morning abhishekam windows, afternoon rest in AC rooms, and unhurried evening aarti visits at Rameswaram and Kanyakumari.",
+        "Every Spiritual Maha Yatra itinerary is paced around temple darshan timings: morning abhishekam windows, afternoon rest in AC rooms, and unhurried evening aarti visits at Rameswaram and Kanyakumari.",
         "If you are looking for a shorter 1-day Karnataka–Tamil Nadu pilgrimage, check our Triranga Darshana One Day Trip, or for an all-India Shiva pilgrimage, explore our 25-Day 12 Jyotirlinga Spiritual Yatra.",
       ],
     },
@@ -419,9 +419,9 @@ export const BLOG_POSTS: BlogPost[] = [
     readTime: "7 min read",
     image: "/images/destinations/12-jyotirlinga-shiva.jpg",
     imageAlt:
-      "12 Jyotirlinga Spiritual Yatra from Bangalore — 25 Days / 24 Nights pan-India pilgrimage by Khushi Tours & Travels",
+      "12 Jyotirlinga Spiritual Yatra from Bangalore: 25 Days / 24 Nights pan-India pilgrimage by Khushi Tours & Travels",
     directAnswer:
-      "The 12 Jyotirlinga Yatra from Bangalore is a 25 Days / 24 Nights pan-India pilgrimage covering all twelve sacred Jyotirlinga shrines of Lord Shiva across 8 states—along with Mathura, Ayodhya, Gaya, and Puri—with AC Volvo Coach or Luxury Tempo Traveller transit, 3-star hotel stays, Satvik vegetarian meals, and senior-friendly pacing.",
+      "The 12 Jyotirlinga Yatra from Bangalore is a 25 Days / 24 Nights pan-India pilgrimage covering all twelve sacred Jyotirlinga shrines of Lord Shiva across 8 states, along with Mathura, Ayodhya, Gaya, and Puri, with AC Volvo Coach or Luxury Tempo Traveller transit, 3-star hotel stays, Satvik vegetarian meals, and senior-friendly pacing.",
     quickOverview: [
       {
         label: "All 12 Jyotirlingas in 1 Yatra",
@@ -493,7 +493,7 @@ export const BLOG_POSTS: BlogPost[] = [
         heading: "Why Choose an Organized Group Coach Yatra Over DIY Multi-Flight Planning?",
         paragraphs: [
           "Visiting all 12 Jyotirlingas independently requires coordinating 8 state borders, remote hill transfers (Kedarnath and Srisailam), local temple darshan queues, and pure vegetarian meals across diverse regions.",
-          "With Khushi Tours & Travels, dual experienced chauffeurs, interstate permits, highway tolls, 3-star hotel check-ins, and 3-time Satvik meals are handled end-to-end—plus EMI payment plans and seasonal early-booking discounts are available on our flagship 12 Jyotirlinga hub.",
+          "With Khushi Tours & Travels, dual experienced chauffeurs, interstate permits, highway tolls, 3-star hotel check-ins, and 3-time Satvik meals are handled end-to-end, plus EMI payment plans and seasonal early-booking discounts are available on our flagship 12 Jyotirlinga hub.",
         ],
       },
       subtopicB: {

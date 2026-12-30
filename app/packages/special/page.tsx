@@ -99,7 +99,7 @@ export default function SpecialOffersPackagesPage() {
                 </div>
 
                 <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-white leading-tight">
-                  Triranga Darshana &mdash;{" "}
+                  Triranga Darshana:{" "}
                   <span className="text-amber-400">
                     One Day Trip
                   </span>

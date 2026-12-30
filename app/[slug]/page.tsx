@@ -418,7 +418,7 @@ export default function LocationLandingPage({ params }: LandingPageProps) {
             </h2>
             <p className="mt-3 max-w-2xl text-slate-600">
               Rental depends on your route and travel details. Contact the team
-              to confirm availability and pricing—no prices are assumed on this
+              to confirm availability and pricing; no prices are assumed on this
               page.
             </p>
           </div>

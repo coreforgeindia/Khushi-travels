@@ -285,7 +285,7 @@ export default function SpecialPackageDetailPage({ params }: PageProps) {
                       South India Sacred Circuit • Starting 12 February 2027
                     </span>
                     <h2 className="font-heading text-2xl sm:text-3xl font-bold text-[#1a365d] mt-1">
-                      Spiritual Maha Yatra &mdash; 6 Nights / 7 Days
+                      Spiritual Maha Yatra (6 Nights / 7 Days)
                     </h2>
                     <p className="text-sm text-gray-600 mt-2 leading-relaxed">
                       A Journey to Sacred Destinations of South India by AC Volvo Bus (Pushback Seats) with comfortable AC Rooms and daily Breakfast, Lunch &amp; Dinner included at ₹21,999 per person.
